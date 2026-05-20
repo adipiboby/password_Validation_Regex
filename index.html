@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -23,6 +23,7 @@
             type="email"
             value="adipimanojkumar@gmail.com"
             placeholder="Enter valid email address"
+            pattern="[\w\.]+@[a-z]+\.[a-z]{2,}"
             required
           />
           <span class="error-message">Please enter a valid email address</span>
@@ -33,8 +34,10 @@
             id="mobile-number"
             name="mobile-number"
             type="tel"
-            value="9848657897"
             placeholder="Enter 10 digit mobile number"
+            minlength="10"
+            maxlength="10"
+            pattern="^[7-9]\d+"
             required
           />
           <span class="error-message">Please enter a valid mobile number</span>

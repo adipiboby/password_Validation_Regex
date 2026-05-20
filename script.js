@@ -1,9 +1,9 @@
 const password = document.getElementById("password");
 const li = document.querySelectorAll(".validation-messages li");
-
+const error = document.getElementsByClassName(".error-message");
+console.log(error)
 password.addEventListener("keyup", (data) => {
-  console.log(data);
-  console.log(password.value);
+
 
   if (password.value === "") {
     li.forEach((item) => {
@@ -14,6 +14,7 @@ password.addEventListener("keyup", (data) => {
       li[0].classList = "match";
     } else {
       li[0].classList = "";
+    
     }
     if (/(.*[\d])/g.test(password.value)) {
       li[1].classList = "match";
