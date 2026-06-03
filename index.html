@@ -51,6 +51,7 @@
             value="qw12erfgA"
             placeholder="Enter new password"
             required
+            pattern="(?=^.{8,}$)((?=.*\d)|(?=.*\W+))(?![.\n])(?=.*[A-Z])(?=.*[a-z]).*$"
           />
           <span class="error-message">Please enter a valid password</span>
         </div>
